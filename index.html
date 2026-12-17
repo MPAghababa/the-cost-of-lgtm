@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7f4">
+<meta name="description" content="Review six AI-generated Python pull requests. Can you spot the statistical mistakes before they cost your team money?">
+<meta property="og:title" content="The Cost of LGTM">
+<meta property="og:description" content="Six AI-generated Python pull requests. All checks pass. Which ones would you ship?">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mpaghababa.github.io/the-cost-of-lgtm/preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The Cost of LGTM. A code review challenge with a pricing model that claims an 18% gain.">
+<title>The Cost of LGTM — A code review challenge</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#172723"/><g fill="none" stroke="#c3f87b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"><circle cx="12" cy="12" r="3"/><path d="M12 15v10M28 25v-9q0-4-4-4h-4m3-3-3 3 3 3"/><circle cx="12" cy="28" r="3"/><circle cx="28" cy="28" r="3"/></g></svg>The Cost of LGTM</div>
+  <div class="actions"><button id="help">How to play</button><button id="restart" aria-label="Restart challenge" title="Restart challenge"></button></div>
+</div></header>
+<main class="wrap" id="app"><noscript>Please enable JavaScript to review the pull requests.</noscript></main>
+<footer class="wrap"><span>Created by <strong>MP Aghababa, PhD</strong></span><span>Fictional cases · Simulated USD · No tracking</span></footer>
+<dialog id="modal" aria-labelledby="dialog-title"><section id="message"></section><form method="dialog"><button class="primary" id="close">Got it</button></form></dialog>
+<script src="cases.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
